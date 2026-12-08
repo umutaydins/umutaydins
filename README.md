@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Umut&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Python&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+%E2%80%A2+Python+%2B+FastAPI;Event-driven+systems+with+RabbitMQ+%26+Kafka;Road+to+Software+Architect+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+%E2%80%A2+Python+%2B+FastAPI;Event-driven+systems+with+RabbitMQ+%26+Kafka" alt="Typing SVG" />
 
 </div>
 
@@ -13,8 +13,7 @@
   "role": "Backend Developer",
   "location": "İzmir, Türkiye",
   "stack": ["Java", "Spring Boot", "Python", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Kafka"],
-  "learning": ["Microservice architecture", "Transactions & isolation levels"],
-  "goal": "Software Architect"
+  "learning": ["Microservice architecture", "Transactions & isolation levels"]
 }
 ```
 
