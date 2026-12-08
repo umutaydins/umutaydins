@@ -218,30 +218,30 @@ flowchart LR
 
 ---
 
-### 🏢 Multi-tenant SaaS Platforms &nbsp;`🔒 private` `🚧 in progress`
+### 🏢 Multi-Tenant SaaS Architecture &nbsp;`🔒 private` `🚧 in progress`
 
-Two products I'm building on the same architectural approach:
+The architecture I use for my multi-tenant SaaS work:
 
 ```mermaid
 flowchart LR
-    PANEL["🧑‍💼 Admin Panel<br/>Next.js"] --> CORE
-    SITES["🌐 Tenant Sites<br/>Next.js"] --> CORE
+    FE["🌐 Frontends<br/>Next.js"] -->|"HTTPS + auth"| CORE
 
     subgraph CORE["🐍 Python Modular Monolith"]
-        T["Tenants"]
-        C["Catalog"]
-        SH["Sharing"]
-        M["Metering"]
+        direction TB
+        MW["Tenant Context<br/>Middleware"]
+        MODS["Domain Modules<br/>(public interfaces only,<br/>no shared models)"]
+        MW --> MODS
     end
 
-    CORE --> PG[("🐘 PostgreSQL<br/>row-level security")]
-    CORE -->|"async jobs"| MEDIA["🎨 Media / AI Service<br/>GPU · models loaded on demand"]
+    MODS -->|"SET app.tenant_id"| PG[("🐘 PostgreSQL<br/>row-level security")]
+    MODS -->|"async jobs"| HEAVY["⚙️ Separate Service<br/>heavy / GPU workloads<br/>scaled on demand"]
 ```
 
-- 🧱 **Modular monolith first** — modules with clear boundaries; a separate service only where the workload truly differs (GPU / gen-AI)
-- 🔐 **Tenant isolation in the database** with PostgreSQL row-level security, not just in application code
-- 🤝 **Explicit, revocable sharing** between tenants — nothing is visible to another party unless it's shared
-- 📚 **Docs-first** — requirements, architecture decisions and diagrams live in the repo next to the code
+- 🧱 **Modular monolith first** — strict module boundaries, one owning module per business rule; split into a service only when a workload truly differs
+- 🔐 **Tenant isolation in the database** — every request sets a tenant context, PostgreSQL row-level security enforces it, so a missed `WHERE` can't leak data
+- 🤝 **Explicit, revocable sharing** — data is invisible to other tenants unless it's shared on purpose
+- 📜 **Contract rules** — no shared domain models across boundaries, backward-compatible contracts, no new queue or resilience pattern unless a task needs it
+- 📚 **Docs-first** — requirements, decision records and diagrams live in the repo next to the code
 
 ---
 
