@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Hi,%20I'm%20Umut&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Backend%20Engineering&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/umutaydins">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=680&lines=%40Transactional+public+void+buildBackends()+%7B+%7D;Event-driven+systems+with+RabbitMQ+%26+Kafka;REST+APIs+%E2%80%A2+Messaging+%E2%80%A2+Data+consistency;Designing+systems+that+fail+gracefully;Road+to+Software+Architect+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=680&lines=%40Transactional+public+void+buildBackends()+%7B+%7D;Event-driven+systems+with+RabbitMQ+%26+Kafka;REST+APIs+%E2%80%A2+Messaging+%E2%80%A2+Data+consistency;Python+%2B+FastAPI+async+services;Designing+systems+that+fail+gracefully;Road+to+Software+Architect+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,7 +30,7 @@ Accept: application/json
   "name": "Umut",
   "role": "Backend Developer",
   "location": "İzmir, Türkiye",
-  "primaryStack": ["Java", "Spring Boot", "PostgreSQL", "MySQL", "Redis", "RabbitMQ", "Kafka"],
+  "primaryStack": ["Java", "Spring Boot", "Python", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Kafka"],
   "interests": ["Distributed systems", "Event-driven architecture", "Database internals"],
   "currentlyLearning": [
     "Microservice architecture",
@@ -43,6 +43,7 @@ Accept: application/json
 ```
 
 - ☕ I build **Java / Spring Boot** backends — clean APIs, clear layers, boring-in-a-good-way code
+- 🐍 I also build **Python / FastAPI** services with async workers for sync and background jobs
 - 📨 I like **message-driven systems** — RabbitMQ, Kafka, and knowing when to choose which
 - 🗄️ I care about **data consistency**: transaction boundaries, idempotency, clean schemas
 - 🧪 I prefer tests that hit **real dependencies** over mocks wherever it makes sense
@@ -115,7 +116,15 @@ sequenceDiagram
 <img src="https://img.shields.io/badge/Spring_Modulith-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
 <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+
+**🐍 Python**
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLAlchemy_2-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+<img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/httpx-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/arq_workers-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 
 **🗄️ Databases & Caching**
 
@@ -139,15 +148,123 @@ sequenceDiagram
 <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
 <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white" />
 <img src="https://img.shields.io/badge/Testcontainers-2E3440?style=for-the-badge&logo=testcontainers&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
 
 **🐳 Infrastructure**
 
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
+**🌐 Also touching**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+
 </div>
+
+---
+
+## 🚀 Recent Projects
+
+### 🏃 [trainsync](https://github.com/umutaydins/trainsync) — self-hosted training platform built on Strava
+
+A multi-user app that keeps a continuously synced copy of every user's Strava history in PostgreSQL and serves it through a typed API. On top of that: gym programming, nutrition logging, a Next.js PWA and a Telegram coach.
+
+```mermaid
+flowchart LR
+    STRAVA["🟧 Strava API"] -->|"webhook"| API
+
+    subgraph Backend["🐍 Python Backend"]
+        API["FastAPI<br/>REST API"]
+        WORKER["arq Worker<br/>sync · backfill · retries"]
+    end
+
+    API -->|"store event,<br/>respond immediately"| DB[("🐘 PostgreSQL")]
+    API -->|"enqueue"| REDIS[("⚡ Redis")]
+    REDIS --> WORKER
+    WORKER -->|"rate-limited client<br/>+ circuit breaker"| STRAVA
+    WORKER -->|"idempotent upsert"| DB
+
+    WEB["🌐 Next.js PWA<br/>(Vercel)"] -->|"HTTPS"| CADDY["Caddy<br/>Gateway"]
+    CADDY --> API
+    BOT["🤖 Telegram Bot"] --> API
+    API -.->|"metrics"| PROM["📈 Prometheus"]
+```
+
+**Engineering highlights**
+- 🚦 **Rate-limit-aware API client** — separate budgets for live sync vs. backfill, backoff with jitter, a circuit breaker, and token refresh guarded by a distributed lock
+- 📥 **Non-blocking webhooks** — events are persisted and deduplicated first; the worker re-reads the current activity state, so duplicate or out-of-order events still converge
+- 🔁 **Resumable backfill** with checkpoints, idempotent upserts and dead-letter retries
+- 🔐 **Per-user data isolation**, invite-only accounts, account export & deletion
+- 🧠 Optional **Claude integration** in the bot that answers questions using API data only
+
+<p>
+<img src="https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+</p>
+
+---
+
+### 🏢 Multi-tenant SaaS Platforms &nbsp;`🔒 private` `🚧 in progress`
+
+Two products I'm building on the same architectural approach:
+
+```mermaid
+flowchart LR
+    PANEL["🧑‍💼 Admin Panel<br/>Next.js"] --> CORE
+    SITES["🌐 Tenant Sites<br/>Next.js"] --> CORE
+
+    subgraph CORE["🐍 Python Modular Monolith"]
+        T["Tenants"]
+        C["Catalog"]
+        SH["Sharing"]
+        M["Metering"]
+    end
+
+    CORE --> PG[("🐘 PostgreSQL<br/>row-level security")]
+    CORE -->|"async jobs"| MEDIA["🎨 Media / AI Service<br/>GPU · models loaded on demand"]
+```
+
+- 🧱 **Modular monolith first** — modules with clear boundaries; a separate service only where the workload truly differs (GPU / gen-AI)
+- 🔐 **Tenant isolation in the database** with PostgreSQL row-level security, not just in application code
+- 🤝 **Explicit, revocable sharing** between tenants — nothing is visible to another party unless it's shared
+- 📚 **Docs-first** — requirements, architecture decisions and diagrams live in the repo next to the code
+
+---
+
+### 🤖 Multi-Agent Dev Harness &nbsp;`🔒 private`
+
+How I run AI coding agents like a small engineering team:
+
+```mermaid
+flowchart LR
+    ME["📱 Me<br/>(Telegram)"] -->|"task"| LEAD["🧭 Lead Agent"]
+    LEAD --> RES["🔎 Researcher"]
+    LEAD --> BE["⚙️ Backend Dev"]
+    LEAD --> FE["🎨 Frontend Dev"]
+    BE --> QA["🧪 QA"]
+    FE --> QA
+    QA -->|"make verify ✅"| PR["🔀 Pull Request"]
+    PR -->|"review & merge"| ME
+    QA -.->|"lessons learned"| LEAD
+```
+
+- 🔀 Agents **only open PRs** — nothing merges without the `make verify` gate and my review
+- 📝 **Lessons loop** — agents report what they learned, the lead curates a shared lessons file, QA flags repeated mistakes
+- 🖥️ Runs unattended on an always-on machine, controlled from my phone
 
 ---
 
@@ -173,7 +290,10 @@ sequenceDiagram
 + [done]     Message-driven integration with RabbitMQ / Kafka
 + [done]     Relational modeling with PostgreSQL & MySQL, caching with Redis
 + [done]     Modular monolith with Spring Modulith
++ [done]     Async Python backend with FastAPI, SQLAlchemy & background workers
++ [done]     Resilient third-party API integration (rate limits, retries, circuit breaker)
 ! [learning] Transaction isolation levels & locking (MVCC, deadlocks)
+! [learning] Multi-tenant SaaS architecture & row-level security
 ! [learning] Microservice architecture fundamentals
 ! [learning] Testing strategy in depth
 - [next]     Outbox pattern & Saga for distributed transactions
