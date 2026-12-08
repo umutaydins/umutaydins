@@ -51,9 +51,6 @@ flowchart LR
 - Modular monolith first; split into a service only when a workload truly differs
 - Tenant isolation enforced in the database with row-level security
 
-### 🤖 Multi-Agent Dev Harness &nbsp;`private`
-A lead AI agent delegates to backend, frontend and QA agents; they only open PRs, gated by `make verify` and my review.
-
 ## 📊 Stats
 
 <div align="center">
