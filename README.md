@@ -25,7 +25,6 @@
 
 <div align="center">
 
-<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
 <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 
 <picture>
